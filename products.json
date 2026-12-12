@@ -1,0 +1,28 @@
+{
+  "settings": {
+    "check_every_hours": 6,
+    "request_delay_seconds": 2,
+    "retries": 3,
+    "db_path": "prices.db"
+  },
+  "products": [
+    {
+      "name": "A Light in the Attic",
+      "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+      "selector": ".product_main .price_color",
+      "target_price": 50.00
+    },
+    {
+      "name": "Tipping the Velvet",
+      "url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html",
+      "selector": ".product_main .price_color",
+      "target_price": 50.00
+    },
+    {
+      "name": "Soumission",
+      "url": "https://books.toscrape.com/catalogue/soumission_998/index.html",
+      "selector": ".product_main .price_color",
+      "target_price": 45.00
+    }
+  ]
+}
